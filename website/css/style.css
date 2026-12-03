@@ -67,3 +67,92 @@ footer {
     background: #172554;
     color: white;
 }
+/* Quiz Listing Section */
+.quiz-list {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #f4f7fb;
+}
+
+.quiz-list h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.section-description {
+    color: #64748b;
+    margin-bottom: 35px;
+}
+
+/* Quiz Cards Layout */
+.quiz-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Individual Quiz Card */
+.quiz-card {
+    background-color: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.quiz-card:hover {
+    transform: translateY(-6px);
+}
+
+.quiz-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.quiz-card p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.quiz-card button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.quiz-card button:hover {
+    background-color: #1d4ed8;
+}
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .quiz-list {
+        padding: 40px 20px;
+    }
+
+    .quiz-list h2 {
+        font-size: 26px;
+    }
+
+    .quiz-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .quiz-card {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
